@@ -1,0 +1,20 @@
+{
+  "name": "calibre-mcp-nodejs",
+  "version": "2.0.0",
+  "description": "A Node.js MCP server for searching and reading books from your Calibre ebook library (Windows compatible)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node server.js"
+  },
+  "keywords": ["mcp", "calibre", "ebook", "search", "windows"],
+  "author": "Claude AI",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {},
+  "bin": {
+    "calibre-mcp": "./server.js"
+  }
+}
