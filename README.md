@@ -2,6 +2,10 @@
 
 A lightweight Node.js MCP server for searching and reading books from your Calibre ebook library. Designed specifically for Windows compatibility.
 
+<a href="https://glama.ai/mcp/servers/@ispyridis/calibre-mcp-nodejs">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@ispyridis/calibre-mcp-nodejs/badge" alt="Calibre Server MCP server" />
+</a>
+
 ## Features
 
 - **Library Search**: Search your Calibre library by title, author, or content
